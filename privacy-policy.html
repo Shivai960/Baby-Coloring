@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Kid-friendly Privacy Policy for Baby Coloring — an offline, ad-free coloring game for children aged 2 to 8 complying with the Google Play Families Policy and COPPA." />
+  <title>Privacy Policy — Baby Coloring</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #fff9f0;
+      --bg-soft: #fff3e2;
+      --card: #ffffff;
+      --ink: #2b2420;
+      --muted: #5c5048;
+      --coral: #e54848;
+      --coral-soft: #ffe5e5;
+      --amber: #c28200;
+      --amber-soft: #fff0c2;
+      --sky: #0e7bb8;
+      --sky-soft: #d9f3ff;
+      --mint: #15803d;
+      --mint-soft: #ddfbe7;
+      --border: #eadcc7;
+      --shadow: #dccbb2;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 20px 16px 56px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    header.hero {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 28px;
+      padding: 32px 28px 28px;
+      box-shadow: 0 6px 0 var(--shadow);
+      margin-bottom: 22px;
+      text-align: center;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      letter-spacing: 0.01em;
+    }
+
+    .badge-mint { background: var(--mint-soft); color: var(--mint); }
+    .badge-sky { background: var(--sky-soft); color: var(--sky); }
+    .badge-amber { background: var(--amber-soft); color: var(--amber); }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.75rem, 4vw, 2.3rem);
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .subtitle {
+      margin: 0 auto 18px;
+      max-width: 560px;
+      color: var(--muted);
+      font-size: 1.04rem;
+    }
+
+    .meta-strip {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px 18px;
+      background: var(--bg-soft);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 10px 18px;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .meta-strip strong { color: var(--ink); }
+
+    .promise-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 12px;
+      margin: 0 0 22px;
+    }
+
+    .promise-card {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 22px;
+      padding: 18px 16px;
+      text-align: center;
+      box-shadow: 0 4px 0 var(--shadow);
+    }
+
+    .promise-card .icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: 14px;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+      font-weight: 800;
+    }
+
+    .icon-mint { background: var(--mint-soft); color: var(--mint); }
+    .icon-coral { background: var(--coral-soft); color: var(--coral); }
+    .icon-amber { background: var(--amber-soft); color: var(--amber); }
+    .icon-sky { background: var(--sky-soft); color: var(--sky); }
+
+    .promise-card h3 {
+      margin: 0 0 4px;
+      font-size: 1rem;
+      color: var(--ink);
+    }
+
+    .promise-card p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+
+    .kid-box {
+      background: var(--mint-soft);
+      border: 2px solid #b6ebc7;
+      border-radius: 24px;
+      padding: 22px 24px;
+      margin-bottom: 22px;
+    }
+
+    .kid-box h2 {
+      margin: 0 0 8px;
+      font-size: 1.25rem;
+      color: var(--mint);
+    }
+
+    .kid-box p {
+      margin: 0 0 10px;
+      color: var(--ink);
+      font-size: 1.02rem;
+    }
+
+    .kid-box ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .kid-box li {
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    main {
+      background: var(--card);
+      border: 2px solid var(--border);
+      border-radius: 28px;
+      padding: 28px 28px 24px;
+      box-shadow: 0 6px 0 var(--shadow);
+    }
+
+    nav.toc {
+      background: var(--bg-soft);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 14px 18px;
+      margin-bottom: 24px;
+    }
+
+    nav.toc strong {
+      display: block;
+      font-size: 0.86rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    nav.toc ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 16px;
+    }
+
+    nav.toc a {
+      font-size: 0.9rem;
+      color: var(--sky);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    nav.toc a:hover,
+    nav.toc a:focus { text-decoration: underline; }
+
+    section {
+      padding: 14px 0 6px;
+      border-top: 1.5px solid var(--border);
+    }
+
+    section:first-of-type {
+      border-top: none;
+      padding-top: 0;
+    }
+
+    h2 {
+      font-size: 1.24rem;
+      margin: 0 0 8px;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 10px;
+      color: var(--ink);
+      font-size: 0.98rem;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin: 6px 0 12px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      font-size: 0.97rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 14px;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1.5px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--bg-soft);
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .status-no {
+      display: inline-block;
+      background: var(--mint-soft);
+      color: var(--mint);
+      font-weight: 700;
+      font-size: 0.8rem;
+      padding: 2px 9px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .callout {
+      background: var(--amber-soft);
+      border: 1.5px solid #f0d07a;
+      border-radius: 16px;
+      padding: 14px 16px;
+      margin: 12px 0;
+      font-size: 0.95rem;
+    }
+
+    .contact-card {
+      background: var(--bg-soft);
+      border: 2px solid var(--border);
+      border-radius: 20px;
+      padding: 18px 20px;
+      margin-top: 10px;
+    }
+
+    a {
+      color: var(--coral);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    a:hover,
+    a:focus { text-decoration: underline; }
+
+    footer {
+      text-align: center;
+      margin-top: 24px;
+      color: var(--muted);
+      font-size: 0.88rem;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 520px) {
+      header.hero, main { padding: 22px 18px; }
+      th, td { padding: 8px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="badge-row">
+        <span class="badge badge-mint">Kid-Safe &amp; Private</span>
+        <span class="badge badge-sky">Ages 2–8</span>
+        <span class="badge badge-amber">Google Play Families Compliant</span>
+      </div>
+      <h1>Privacy Policy for Baby Coloring</h1>
+      <p class="subtitle">A safe, joyful, offline coloring game made for young children—with clear, honest privacy promises for parents and guardians.</p>
+      <div class="meta-strip">
+        <span><strong>App:</strong> Baby Coloring</span>
+        <span><strong>Package:</strong> com.aistudio.babycoloring.kqtvmx</span>
+        <span><strong>Effective Date:</strong> December 25, 2026</span>
+      </div>
+    </header>
+
+    <div class="promise-grid" aria-label="Privacy highlights">
+      <div class="promise-card">
+        <div class="icon icon-mint" aria-hidden="true">&#10003;</div>
+        <h3>Zero Data Collected</h3>
+        <p>No accounts, names, emails, location, or tracking of any kind.</p>
+      </div>
+      <div class="promise-card">
+        <div class="icon icon-coral" aria-hidden="true">&#9829;</div>
+        <h3>Zero Ads</h3>
+        <p>No banner ads, pop-up videos, or advertising SDKs anywhere.</p>
+      </div>
+      <div class="promise-card">
+        <div class="icon icon-amber" aria-hidden="true">&#9733;</div>
+        <h3>No Purchases</h3>
+        <p>No in-app store, subscriptions, or surprise spending buttons.</p>
+      </div>
+      <div class="promise-card">
+        <div class="icon icon-sky" aria-hidden="true">&#9992;</div>
+        <h3>100% Offline</h3>
+        <p>No internet permission needed—all drawings stay on your device.</p>
+      </div>
+    </div>
+
+    <aside class="kid-box" aria-labelledby="kid-friendly-heading">
+      <h2 id="kid-friendly-heading">A Simple Note for Kids</h2>
+      <p><strong>Welcome to Baby Coloring!</strong> This app is just for coloring, stickers, and fun sounds.</p>
+      <ul>
+        <li>We never ask for your name, birthday, photo, or phone number.</li>
+        <li>We never show ads or try to sell you anything.</li>
+        <li>Your colorful pictures stay safely right inside your own phone or tablet.</li>
+        <li>Grown-ups have a special locked button with a little math puzzle for settings.</li>
+      </ul>
+    </aside>
+
+    <main>
+      <nav class="toc" aria-label="Jump to section">
+        <strong>Jump to a Section</strong>
+        <ul>
+          <li><a href="#overview">1. Overview</a></li>
+          <li><a href="#data-collection">2. Data Collection</a></li>
+          <li><a href="#local-storage">3. Local Storage &amp; Backups</a></li>
+          <li><a href="#permissions">4. Permissions &amp; Audio</a></li>
+          <li><a href="#no-ads">5. Ads &amp; Third Parties</a></li>
+          <li><a href="#families">6. Families Policy &amp; COPPA</a></li>
+          <li><a href="#parent-controls">7. Parental Gate &amp; Deletion</a></li>
+          <li><a href="#changes">8. Policy Updates</a></li>
+          <li><a href="#contact">9. Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <section id="overview">
+        <h2>1. Who We Are &amp; Scope</h2>
+        <p>This Privacy Policy applies to the Android application <strong>Baby Coloring</strong> (package name: <code>com.aistudio.babycoloring.kqtvmx</code>), an interactive finger-coloring game designed for children aged 2 to 8. It explains how the app protects children's privacy in accordance with the <strong>Google Play Families Policy</strong>, the <strong>Children's Online Privacy Protection Act (COPPA)</strong>, and applicable international privacy laws such as the <strong>GDPR</strong>.</p>
+        <p>Because Baby Coloring runs completely offline and does not operate user accounts or remote servers, <strong>we do not collect, transmit, store, share, or sell personal information from you or your child.</strong></p>
+      </section>
+
+      <section id="data-collection">
+        <h2>2. Information We Do Not Collect</h2>
+        <p>In line with Google Play's Data Safety declaration, Baby Coloring collects and shares <strong>zero</strong> user data:</p>
+        <table aria-label="Data collection summary">
+          <thead>
+            <tr>
+              <th>Data Category</th>
+              <th>Collected?</th>
+              <th>Details</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Personal info (name, email, phone, account ID)</td>
+              <td><span class="status-no">No</span></td>
+              <td>No sign-in, registration, or contact forms exist in the app.</td>
+            </tr>
+            <tr>
+              <td>Location (precise or approximate)</td>
+              <td><span class="status-no">No</span></td>
+              <td>No location permissions or GPS features are used.</td>
+            </tr>
+            <tr>
+              <td>Photos, videos &amp; files</td>
+              <td><span class="status-no">No</span></td>
+              <td>No camera or external media storage permissions are requested.</td>
+            </tr>
+            <tr>
+              <td>Audio &amp; microphone recordings</td>
+              <td><span class="status-no">No</span></td>
+              <td>The app never accesses the microphone or records voice.</td>
+            </tr>
+            <tr>
+              <td>Device or Advertising IDs</td>
+              <td><span class="status-no">No</span></td>
+              <td>No Google Advertising ID, SSAID tracking, or fingerprinting.</td>
+            </tr>
+            <tr>
+              <td>App activity, analytics &amp; crash logs</td>
+              <td><span class="status-no">No</span></td>
+              <td>No analytics SDKs, telemetry, or remote crash reporters are bundled.</td>
+            </tr>
+            <tr>
+              <td>Financial or purchase info</td>
+              <td><span class="status-no">No</span></td>
+              <td>No in-app purchases, subscriptions, or payment processing.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="local-storage">
+        <h2>3. Local Device Storage &amp; Android Backups</h2>
+        <p>To let children save and revisit their artwork, Baby Coloring stores the following data strictly on the device itself:</p>
+        <ul>
+          <li><strong>Artwork progress (Room database — <code>baby_coloring_db</code>):</strong> Filled colors, finger-paint brush strokes, completed pages, stars earned, and unlocked stickers.</li>
+          <li><strong>App settings (DataStore — <code>baby_coloring_prefs</code>):</strong> Preferences for Sound Effects, Spoken Color Names, and Stay-Inside-the-Lines drawing mode.</li>
+        </ul>
+        <p>This local data is never sent to the developer or any third party. If you have <strong>Android Auto Backup</strong> or device-to-device transfer turned on in your phone or tablet's system settings, Android may back up this local app data directly to your personal Google account under <a href="https://policies.google.com/privacy" rel="noopener noreferrer">Google's Privacy Policy</a>. You can disable Android backup for this app at any time in your device settings.</p>
+      </section>
+
+      <section id="permissions">
+        <h2>4. Device Permissions, Voice &amp; Sound Effects</h2>
+        <p>Baby Coloring follows strict permission minimization:</p>
+        <ul>
+          <li><strong>No runtime/dangerous permissions:</strong> The app does not ask for Camera, Microphone, Storage/Media, Location, Contacts, Phone, or Notifications permissions.</li>
+          <li><strong>No internet permission:</strong> The app manifest does not declare <code>android.permission.INTERNET</code>, so the app cannot transmit data over the network.</li>
+          <li><strong>Spoken Color Names (local TTS):</strong> To help young children learn colors, the app declares an explicit Android 11+ package visibility query (<code>android.intent.action.TTS_SERVICE</code>) solely to use the device's built-in Text-to-Speech engine locally. You can turn spoken color names off at any time in the toolbar or Parent Controls.</li>
+          <li><strong>Synthesized Sound Effects:</strong> Chimes and celebration fanfare sounds are generated locally on the device in real time using Android's <code>AudioTrack</code> API. No audio files are downloaded or uploaded.</li>
+        </ul>
+      </section>
+
+      <section id="no-ads">
+        <h2>5. No Ads, No In-App Purchases &amp; No Third-Party SDKs</h2>
+        <p>In full compliance with Google Play's Families Ads and Monetization rules:</p>
+        <ul>
+          <li>Baby Coloring displays <strong>no advertisements</strong> of any kind (no banners, interstitials, rewarded videos, or cross-promotions).</li>
+          <li>Baby Coloring contains <strong>no in-app purchases</strong>, loot boxes, or paid unlocks.</li>
+          <li>Baby Coloring bundles <strong>no third-party advertising, analytics, social, or tracking SDKs</strong>.</li>
+          <li>Baby Coloring provides <strong>no user-to-user chat, social sharing, or external web links</strong> accessible to children inside the app.</li>
+        </ul>
+      </section>
+
+      <section id="families">
+        <h2>6. Children's Privacy (Google Play Families, COPPA &amp; GDPR-K)</h2>
+        <p>Baby Coloring is intentionally built for children aged 2 to 8 and adheres to the <strong>Google Play Families Policy</strong>, <strong>COPPA</strong> (United States), and the <strong>GDPR / GDPR-K</strong> (European Union and EEA) standards:</p>
+        <ul>
+          <li>We do not knowingly collect, use, or disclose personal information from children under 13 (or under any higher age threshold required by local law).</li>
+          <li>Because no personal information is collected or sent off the device, verifiable parental consent for data collection is not triggered.</li>
+          <li>If a parent or guardian believes any personal information was inadvertently shared with us (for example, by sending us an email), please contact us and we will promptly delete it.</li>
+        </ul>
+      </section>
+
+      <section id="parent-controls">
+        <h2>7. Parental Gate, Controls &amp; Deleting Data</h2>
+        <p>Parent-facing settings in Baby Coloring are protected behind a math-based <strong>Parental Gate</strong> (accessed via the shield icon in the top corner of the Home screen). Inside <strong>Parent Controls</strong>, parents and guardians can:</p>
+        <ul>
+          <li>Turn <strong>Sound Effects</strong> on or off.</li>
+          <li>Turn <strong>Spoken Color Names</strong> on or off.</li>
+          <li>Review the app's offline kid-safety summary and current app version.</li>
+          <li>Use <strong>Reset All Progress</strong> (with an extra confirmation step) to permanently erase all saved drawings, stars, and unlocked stickers on the device.</li>
+        </ul>
+        <div class="callout">
+          <strong>Additional ways to remove local data:</strong> Parents can also delete all local app data at any time via Android <strong>Settings → Apps → Baby Coloring → Storage → Clear storage</strong>, or by uninstalling the app.
+        </div>
+      </section>
+
+      <section id="changes">
+        <h2>8. Changes to This Privacy Policy</h2>
+        <p>If we ever update Baby Coloring in a way that changes how information is handled (for example, if we add an optional parent-only feature in a future release), we will update this Privacy Policy, revise the <strong>Effective Date</strong> at the top of this page, and update our Google Play Data Safety declarations before publishing the change.</p>
+      </section>
+
+      <section id="contact">
+        <h2>9. Contact Us</h2>
+        <p>If you are a parent, guardian, educator, or reviewer with questions about this Privacy Policy, Baby Coloring's privacy practices, or any email correspondence you have sent us, please reach out directly:</p>
+        <div class="contact-card">
+          <p style="margin-bottom: 6px;"><strong>Developer:</strong> Baby Coloring</p>
+          <p style="margin-bottom: 6px;"><strong>Email:</strong> <a href="mailto:vaibhavsingh777@gmail.com?subject=Baby%20Coloring%20Privacy%20Inquiry">vaibhavsingh777@gmail.com</a></p>
+          <p style="margin-bottom: 0; color: var(--muted); font-size: 0.9rem;">Note: Emails sent to us are used solely to respond to your question and are deleted afterward upon request.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 Baby Coloring (<code>com.aistudio.babycoloring.kqtvmx</code>). All rights reserved.<br />
+      This privacy policy webpage itself sets no cookies, loads no external scripts, and collects no visitor data.</p>
+    </footer>
+  </div>
+</body>
+</html>
